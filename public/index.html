@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Srihari - Full Stack Developer Portfolio">
+    <meta name="author" content="Srihari">
+    
+    <!-- SEO & Favicon -->
+    <title>Srihari | Full Stack Developer</title>
+    
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <!-- Styles -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="noise"></div>
+    <div class="glow" id="glow"></div>
+
+    <!-- Nav -->
+    <nav class="nav" id="nav">
+        <div class="nav-inner">
+            <a href="#" class="logo"><span class="logo-g">&lt;</span>S<span class="logo-c">/</span><span class="logo-g">&gt;</span></a>
+            <div class="nav-menu" id="navMenu">
+                <a href="#about" class="nav-a">About</a>
+                <a href="#exp" class="nav-a">Experience</a>
+                <a href="#projects" class="nav-a">Projects</a>
+                <a href="#skills" class="nav-a">Skills</a>
+                <a href="#contact" class="nav-a">Contact</a>
+            </div>
+            <div class="nav-right">
+                <a href="#contact" class="nav-cta">Let's Talk</a>
+                <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+                    <span></span><span></span><span></span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero -->
+    <section class="hero" id="hero">
+        <canvas id="particles"></canvas>
+        <div class="hero-wrap">
+            <div class="hero-left">
+                <div class="hero-tag fade-up"><div class="tag-dot"></div><span>Available for work</span></div>
+                <h1 style="font-family:var(--font-display);margin-bottom:22px;">
+                    <span class="hero-hi">Hello, I'm</span>
+                    <span class="hero-name">Srihari Payyavula</span>
+                    <span class="hero-role"><span id="typed"></span><span class="caret">|</span></span>
+                </h1>
+                <p class="hero-desc fade-up">I build exceptional digital experiences at the intersection of design and technology. Focused on crafting clean, performant applications with modern web tech.</p>
+                <div class="hero-btns fade-up">
+                    <a href="#projects" class="btn btn-fill">View Projects <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17L17 7M17 7H7M17 7V17"/></svg></a>
+                    <a href="#contact" class="btn btn-ghost">Get In Touch</a>
+                </div>
+                <div class="hero-nums fade-up">
+                    <div class="hero-num"><b><span class="counter" data-to="1">0</span><span>+</span></b><small>Year Experience</small></div>
+                    <div class="num-div"></div>
+                    <div class="hero-num"><b><span class="counter" data-to="2">0</span><span>+</span></b><small>Projects Built</small></div>
+                    <div class="num-div"></div>
+                    <div class="hero-num"><b><span class="counter" data-to="10">0</span><span>+</span></b><small>Technologies</small></div>
+                </div>
+            </div>
+            <div class="hero-visual fade-up">
+                <div class="code-win">
+                    <div class="code-top">
+                        <div class="dots"><i></i><i></i><i></i></div>
+                        <span class="code-file">developer.js</span>
+                    </div>
+                    <pre class="code-body"><code><span class="cc">// Welcome to my world</span>
+<span class="ck">const</span> <span class="cv">dev</span> = {
+  <span class="cp">name</span>: <span class="cs">"Srihari Payyavula"</span>,
+  <span class="cp">role</span>: <span class="cs">"Full Stack Developer"</span>,
+  <span class="cp">skills</span>: [
+    <span class="cs">"Angular"</span>, <span class="cs">"ASP.NET Core"</span>,
+    <span class="cs">"TypeScript"</span>, <span class="cs">"SQL Server"</span>
+  ],
+  <span class="cm">build</span>() {
+    <span class="ck">return</span> <span class="cs">"Let's create!"</span>;
+  }
+};</code></pre>
+                </div>
+            </div>
+        </div>
+        <div class="side-links">
+            <a href="https://github.com/sriharipayyavula66-spec" target="_blank" aria-label="GitHub"><i class="fab fa-github"></i></a>
+            <a href="https://www.linkedin.com/in/srihari-payyavula-66235126b/" target="_blank" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+        </div>
+        <div class="scroll-ind"><span>Scroll</span><div class="scroll-bar"></div></div>
+    </section>
+
+    <!-- About -->
+    <section class="about" id="about">
+        <div class="container">
+            <div class="sec-label"><span class="sec-num">01</span><span class="sec-line"></span><span class="sec-text">About Me</span></div>
+            <div class="about-grid">
+                <div class="about-content">
+                    <h2 class="about-title">Passionate about building <span class="grad-text">scalable web applications</span> that matter</h2>
+                    <p class="about-p">I'm a Full Stack Developer with over 1+ year of professional experience building enterprise-level web applications using Angular, ASP.NET Core, Web APIs, and SQL Server. My journey started with Java development and evolved into mastering modern full-stack technologies.</p>
+                    <p class="about-p">I specialize in building responsive, performant applications with clean architecture and RESTful APIs. I'm passionate about leveraging AI-driven technologies to deliver innovative, user-focused solutions.</p>
+                    <div class="about-feats">
+                        <div class="about-feat">
+                            <div class="feat-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"/></svg></div>
+                            <div><h4>Fast Learner</h4><p>Quick to pick up new technologies and frameworks</p></div>
+                        </div>
+                        <div class="about-feat">
+                            <div class="feat-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/></svg></div>
+                            <div><h4>Clean Code</h4><p>Writing maintainable, well-structured code</p></div>
+                        </div>
+                        <div class="about-feat">
+                            <div class="feat-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M8 14s1.5 2 4 2 4-2 4-2M9 9h.01M15 9h.01"/></svg></div>
+                            <div><h4>User Focused</h4><p>Designing with the end-user experience in mind</p></div>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-card-wrap">
+                    <div class="about-card">
+                        <div class="avatar">S</div>
+                        <span class="card-name">Srihari Payyavula</span>
+                        <span class="card-role">Full Stack Developer</span>
+                        <div class="card-status"><div class="status-dot"></div>Open to opportunities</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Experience -->
+    <section class="exp" id="exp">
+        <div class="container">
+            <div class="sec-label"><span class="sec-num">02</span><span class="sec-line"></span><span class="sec-text">Experience</span></div>
+            <div class="tl">
+                <div class="tl-item">
+                    <div class="tl-mark"><div class="tl-dot"></div><div class="tl-line"></div></div>
+                    <div class="tl-body">
+                        <div class="tl-head"><div><h3 class="tl-title">Software Engineer</h3><span class="tl-co">Snovasys Software Solutions</span></div><span class="tl-date">March 2025 - April 2026</span></div>
+                        <p class="tl-desc">Full Stack Developer with 1+ year of experience building scalable web applications using Angular, .NET Web API, and SQL Server. Skilled in responsive UI design, RESTful APIs, performance optimization, and leveraging AI-driven technologies to deliver innovative, user-focused solutions.</p>
+                        <div class="tl-tags"><span>Angular</span><span>.NET Web API</span><span>SQL Server</span><span>TypeScript</span><span>C#</span><span>REST APIs</span></div>
+                    </div>
+                </div>
+                <div class="tl-item">
+                    <div class="tl-mark"><div class="tl-dot"></div><div class="tl-line"></div></div>
+                    <div class="tl-body">
+                        <div class="tl-head"><div><h3 class="tl-title">Java Developer Intern</h3><span class="tl-co">CVCORP, Hyderabad</span></div><span class="tl-date">Aug 2024 - Feb 2025</span></div>
+                        <p class="tl-desc">Worked as a Java Intern, gaining hands-on experience in core Java concepts including OOP, collections, exception handling, and basic application development. Contributed to learning and implementing backend logic, improving problem-solving skills and understanding of real-world development practices.</p>
+                        <div class="tl-tags"><span>Java</span><span>OOP</span><span>Collections</span><span>Exception Handling</span><span>Backend Development</span></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects -->
+    <section class="projects" id="projects">
+        <div class="container">
+            <div class="sec-label"><span class="sec-num">03</span><span class="sec-line"></span><span class="sec-text">Projects</span></div>
+            <h2 class="proj-head">Things I've <span class="grad-text">Built</span></h2>
+
+            <div class="feat-proj">
+                <div class="feat-img">
+                    <img src="https://images.unsplash.com/photo-1555396273-367ea4eb4db5?w=800&h=500&fit=crop" alt="Food Ordering System" loading="lazy">
+                    <div class="feat-img-ov"></div>
+                </div>
+                <div>
+                    <span class="feat-label">Featured Project</span>
+                    <h3 class="feat-title">Online Food Ordering System</h3>
+                    <p class="feat-desc">Full-stack Online Food Ordering System enabling users to browse restaurants, search food items, and place orders seamlessly. Implemented secure user authentication, dynamic menu listing, and efficient cart management. Features include address management, multiple payment options, real-time order tracking, and order history functionality.</p>
+                    <div class="feat-tech"><span>Angular</span><span>.NET Web API</span><span>SQL Server</span></div>
+                    <div class="feat-links">
+                        <a href="#"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 01-2 2H5a2 2 0 01-2-2V8a2 2 0 012-2h6M15 3h6v6M10 14L21 3"/></svg> Live Demo</a>
+                        <a href="https://github.com/sriharipayyavula66-spec" target="_blank"><i class="fab fa-github"></i> Source Code</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="feat-proj">
+                <div class="feat-img">
+                    <img src="https://images.unsplash.com/photo-1554224155-8d04cb21cd6c?w=800&h=500&fit=crop" alt="Bill Management System" loading="lazy">
+                    <div class="feat-img-ov"></div>
+                </div>
+                <div>
+                    <span class="feat-label">Featured Project</span>
+                    <h3 class="feat-title">Bill Management System</h3>
+                    <p class="feat-desc">Comprehensive billing system that allows users to manage and track multiple types of bills in one centralized platform. Enables users to add various bills (electricity, utilities, etc.) with clear visibility of paid and pending bills along with total spending insights. Includes secure login/signup authentication, invoice generation, payment tracking, and monthly analytics dashboard.</p>
+                    <div class="feat-tech"><span>Firebase</span><span>Angular</span><span>TypeScript</span><span>Real-time Sync</span></div>
+                    <div class="feat-links">
+                        <a href="#"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 01-2 2H5a2 2 0 01-2-2V8a2 2 0 012-2h6M15 3h6v6M10 14L21 3"/></svg> Live Demo</a>
+                        <a href="https://github.com/sriharipayyavula66-spec" target="_blank"><i class="fab fa-github"></i> Source Code</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="proj-more">
+                <a href="https://github.com/sriharipayyavula66-spec" target="_blank" class="btn btn-ghost"><i class="fab fa-github"></i> View More on GitHub</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills -->
+    <section class="skills" id="skills">
+        <div class="container">
+            <div class="sec-label"><span class="sec-num">04</span><span class="sec-line"></span><span class="sec-text">Skills</span></div>
+            <h2 class="skills-head">My <span class="grad-text">Tech Stack</span></h2>
+            <div class="skill-cats">
+                <div class="skill-cat">
+                    <h3 class="cat-title">Frontend</h3>
+                    <div class="skill-pills">
+                        <div class="pill"><i class="fab fa-html5"></i>HTML</div>
+                        <div class="pill"><i class="fab fa-css3-alt"></i>CSS</div>
+                        <div class="pill"><i class="fab fa-angular"></i>Tailwind</div>
+                        <div class="pill"><i class="fab fa-js-square"></i>JavaScript</div>
+                        <div class="pill"><i class="fas fa-code"></i>TypeScript</div>
+                        <div class="pill"><i class="fas fa-wind"></i>Angular</div>
+                    </div>
+                </div>
+                <div class="skill-cat">
+                    <h3 class="cat-title">Backend</h3>
+                    <div class="skill-pills">
+                        <div class="pill"><i class="fab fa-windows"></i>C#</div>
+                        <div class="pill"><i class="fab fa-java"></i>ASP.NET Core</div>
+                        <div class="pill"><i class="fas fa-server"></i>Web APIs</div>
+                        <div class="pill"><i class="fas fa-code"></i>RESTful APIs</div>
+                        <div class="pill"><i class="fas fa-exchange-alt"></i>Microservices</div>
+                     
+                        
+                    </div>
+                </div>
+                <div class="skill-cat">
+                    <h3 class="cat-title">Database & Tools</h3>
+                    <div class="skill-pills">
+                        <div class="pill"><i class="fas fa-database"></i>MS SQL</div>
+                        <div class="pill"><i class="fas fa-database"></i>MySQL</div>
+                        <div class="pill"><i class="fas fa-database"></i>MS SQL Server</div>
+                        <div class="pill"><i class="fab fa-git-alt"></i>Git</div>
+                        <div class="pill"><i class="fab fa-github"></i>GitHub</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact -->
+    <section class="contact" id="contact">
+        <div class="container">
+            <div class="sec-label"><span class="sec-num">05</span><span class="sec-line"></span><span class="sec-text">Contact</span></div>
+            <div class="contact-wrap">
+                <div>
+                    <h2 class="contact-head">Let's work <span class="grad-text">together</span></h2>
+                    <p class="contact-desc">I'm currently looking for new opportunities. Whether you have a question, a project idea, or just want to say hi - my inbox is always open!</p>
+                    <div class="c-infos">
+                        <a href="mailto:sriharipayyavula66@gmail.com" class="c-info"><i class="fas fa-envelope"></i><span>sriharipayyavula66@gmail.com</span></a>
+                        <div class="c-info"><i class="fas fa-map-marker-alt"></i><span>Ongole, Prakasam Dist, Andhra Pradesh</span></div>
+                    </div>
+                    <div class="c-socials">
+                        <a href="https://github.com/sriharipayyavula66-spec" target="_blank" class="c-soc" aria-label="GitHub"><i class="fab fa-github"></i></a>
+                        <a href="https://www.linkedin.com/in/srihari-payyavula-66235126b/" target="_blank" class="c-soc" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                    </div>
+                </div>
+                <form class="c-form" id="cForm" action="https://formspree.io/f/mpqolyyr" method="POST">
+                    <div class="fg"><input type="text" name="user_name" class="fi" placeholder=" " required><label class="fl">Your Name</label></div>
+                    <div class="fg"><input type="email" name="user_email" class="fi" placeholder=" " required><label class="fl">Your Email</label></div>
+                    <div class="fg"><input type="text" name="subject" class="fi" placeholder=" " required><label class="fl">Subject</label></div>
+                    <div class="fg"><textarea name="message" class="fi fi-ta" rows="4" placeholder=" " required></textarea><label class="fl">Your Message</label></div>
+                    <button type="submit" class="btn btn-fill btn-sub"><span class="bt">Send Message</span><span class="bl"><span class="spinner"></span></span><span class="bs">Sent!</span></button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-inner">
+                <p>Designed & Built by <span class="grad-text">Srihari</span></p>
+                <p>&copy; <span id="yr"></span> All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.4/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.4/ScrollTrigger.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
